@@ -1,0 +1,2 @@
+`kill yourself
+STAFF ONLY MEMBERS ALOWED`
